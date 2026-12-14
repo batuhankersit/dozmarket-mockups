@@ -1,4 +1,3 @@
 # DozMarket listing images
 
-Public copies of the listing mockups for the DozMarket Etsy shop, so Printify can fetch them at full size.
-All images show the shop's own designs. Print files are not stored here.
+Not used for uploads: Printify does not accept mockups from GitHub links. Kept as a public archive of the listing images.
