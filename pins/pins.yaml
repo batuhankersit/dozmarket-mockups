@@ -1,0 +1,90 @@
+typescript-pin-1:
+  image: typescript-pin-1.jpg
+  title: TypeScript Cheat Sheet Desk Mat – XXL Developer Mouse Pad
+  description: 'A TypeScript reference that lives on your desk: the syntax and patterns you look up every day, printed large and readable on an XXL 31.5 × 15.5 in desk mat. Every example checked before printing. Great developer desk setup upgrade and programmer gift.'
+  link: https://www.etsy.com/listing/4639866333
+typescript-pin-2:
+  image: typescript-pin-2.jpg
+  title: TypeScript Cheat Sheet – Large, Readable Code on Your Desk
+  description: Stop alt-tabbing to the docs. This TypeScript desk mat keeps the essentials in view in big, readable monospace text. Every example checked before printing. XXL 31.5 × 15.5 in, non-slip rubber base.
+  link: https://www.etsy.com/listing/4639866333
+typescript-pin-3:
+  image: typescript-pin-3.jpg
+  title: Gift for TypeScript Developers – Cheat Sheet Desk Mat
+  description: Looking for a gift for a programmer? A TypeScript cheat sheet desk mat they will actually use every day. XXL 31.5 × 15.5 in, edge-to-edge print, printed to order and shipped from the US.
+  link: https://www.etsy.com/listing/4639866333
+react-pin-1:
+  image: react-pin-1.jpg
+  title: React Cheat Sheet Desk Mat – XXL Developer Mouse Pad
+  description: 'A React reference that lives on your desk: the syntax and patterns you look up every day, printed large and readable on an XXL 31.5 × 15.5 in desk mat. Every example type-checks against React 19. Great developer desk setup upgrade and programmer gift.'
+  link: https://www.etsy.com/listing/4639859418
+react-pin-2:
+  image: react-pin-2.jpg
+  title: React Cheat Sheet – Large, Readable Code on Your Desk
+  description: Stop alt-tabbing to the docs. This React desk mat keeps the essentials in view in big, readable monospace text. Every example type-checks against React 19. XXL 31.5 × 15.5 in, non-slip rubber base.
+  link: https://www.etsy.com/listing/4639859418
+react-pin-3:
+  image: react-pin-3.jpg
+  title: Gift for React Developers – Cheat Sheet Desk Mat
+  description: Looking for a gift for a programmer? A React cheat sheet desk mat they will actually use every day. XXL 31.5 × 15.5 in, edge-to-edge print, printed to order and shipped from the US.
+  link: https://www.etsy.com/listing/4639859418
+react-native-pin-1:
+  image: react-native-pin-1.jpg
+  title: React Native Cheat Sheet Desk Mat – XXL Developer Mouse Pad
+  description: 'A React Native reference that lives on your desk: the syntax and patterns you look up every day, printed large and readable on an XXL 31.5 × 15.5 in desk mat. Every example type-checks against React Native 0.89. Great developer desk setup upgrade and programmer gift.'
+  link: https://www.etsy.com/listing/4639859364
+react-native-pin-2:
+  image: react-native-pin-2.jpg
+  title: React Native Cheat Sheet – Large, Readable Code on Your Desk
+  description: Stop alt-tabbing to the docs. This React Native desk mat keeps the essentials in view in big, readable monospace text. Every example type-checks against React Native 0.89. XXL 31.5 × 15.5 in, non-slip rubber base.
+  link: https://www.etsy.com/listing/4639859364
+react-native-pin-3:
+  image: react-native-pin-3.jpg
+  title: Gift for React Native Developers – Cheat Sheet Desk Mat
+  description: Looking for a gift for a programmer? A React Native cheat sheet desk mat they will actually use every day. XXL 31.5 × 15.5 in, edge-to-edge print, printed to order and shipped from the US.
+  link: https://www.etsy.com/listing/4639859364
+nextjs-pin-1:
+  image: nextjs-pin-1.jpg
+  title: Next.js Cheat Sheet Desk Mat – XXL Developer Mouse Pad
+  description: 'A Next.js reference that lives on your desk: the syntax and patterns you look up every day, printed large and readable on an XXL 31.5 × 15.5 in desk mat. Every example type-checks against Next.js 16. Great developer desk setup upgrade and programmer gift.'
+  link: https://www.etsy.com/listing/4639859290
+nextjs-pin-2:
+  image: nextjs-pin-2.jpg
+  title: Next.js Cheat Sheet – Large, Readable Code on Your Desk
+  description: Stop alt-tabbing to the docs. This Next.js desk mat keeps the essentials in view in big, readable monospace text. Every example type-checks against Next.js 16. XXL 31.5 × 15.5 in, non-slip rubber base.
+  link: https://www.etsy.com/listing/4639859290
+nextjs-pin-3:
+  image: nextjs-pin-3.jpg
+  title: Gift for Next.js Developers – Cheat Sheet Desk Mat
+  description: Looking for a gift for a programmer? A Next.js cheat sheet desk mat they will actually use every day. XXL 31.5 × 15.5 in, edge-to-edge print, printed to order and shipped from the US.
+  link: https://www.etsy.com/listing/4639859290
+tailwind-pin-1:
+  image: tailwind-pin-1.jpg
+  title: Tailwind CSS Cheat Sheet Desk Mat – XXL Developer Mouse Pad
+  description: 'A Tailwind CSS reference that lives on your desk: the syntax and patterns you look up every day, printed large and readable on an XXL 31.5 × 15.5 in desk mat. Every class verified against Tailwind CSS v4. Great developer desk setup upgrade and programmer gift.'
+  link: https://www.etsy.com/listing/4639866001
+tailwind-pin-2:
+  image: tailwind-pin-2.jpg
+  title: Tailwind CSS Cheat Sheet – Large, Readable Code on Your Desk
+  description: Stop alt-tabbing to the docs. This Tailwind CSS desk mat keeps the essentials in view in big, readable monospace text. Every class verified against Tailwind CSS v4. XXL 31.5 × 15.5 in, non-slip rubber base.
+  link: https://www.etsy.com/listing/4639866001
+tailwind-pin-3:
+  image: tailwind-pin-3.jpg
+  title: Gift for Tailwind CSS Developers – Cheat Sheet Desk Mat
+  description: Looking for a gift for a programmer? A Tailwind CSS cheat sheet desk mat they will actually use every day. XXL 31.5 × 15.5 in, edge-to-edge print, printed to order and shipped from the US.
+  link: https://www.etsy.com/listing/4639866001
+linux-command-line-pin-1:
+  image: linux-command-line-pin-1.jpg
+  title: Linux Command Line Cheat Sheet Desk Mat – XXL Developer Mouse Pad
+  description: 'A Linux Command Line reference that lives on your desk: the syntax and patterns you look up every day, printed large and readable on an XXL 31.5 × 15.5 in desk mat. Every shell example passes ShellCheck. Great developer desk setup upgrade and programmer gift.'
+  link: https://www.etsy.com/listing/4639865943
+linux-command-line-pin-2:
+  image: linux-command-line-pin-2.jpg
+  title: Linux Command Line Cheat Sheet – Large, Readable Code on Your Desk
+  description: Stop alt-tabbing to the docs. This Linux Command Line desk mat keeps the essentials in view in big, readable monospace text. Every shell example passes ShellCheck. XXL 31.5 × 15.5 in, non-slip rubber base.
+  link: https://www.etsy.com/listing/4639865943
+linux-command-line-pin-3:
+  image: linux-command-line-pin-3.jpg
+  title: Gift for Linux Command Line Developers – Cheat Sheet Desk Mat
+  description: Looking for a gift for a programmer? A Linux Command Line cheat sheet desk mat they will actually use every day. XXL 31.5 × 15.5 in, edge-to-edge print, printed to order and shipped from the US.
+  link: https://www.etsy.com/listing/4639865943
